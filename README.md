@@ -1,158 +1,189 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Divytosh%20Upadhyay&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20%7C%20Data%20Analyst%20%7C%20Research%20Analyst&descAlignY=62&descSize=20" alt="Divytosh Upadhyay banner" />
-</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2C9CF6&center=true&vCenter=true&width=800&lines=AI+Engineer+building+ML+models+and+data+pipelines;Research+Analyst+at+Insights+Elite+Onsite;Python+%7C+SQL+%7C+Machine+Learning+%7C+Streamlit;Turning+raw+data+into+business+insights" alt="Typing animation" />
-</p>
+<!-- ===================================================== -->
+<!-- DIVYTOSH UPADHYAY | PREMIUM AI ENGINEER GITHUB PROFILE -->
+<!-- ===================================================== -->
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Divy-techie-cmd&label=Profile%20Views&style=for-the-badge&color=2C9CF6" alt="Profile views" />
-  <a href="https://github.com/Divy-techie-cmd?tab=followers"><img src="https://img.shields.io/github/followers/Divy-techie-cmd?style=for-the-badge&logo=github&color=181717" alt="Followers" /></a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://divytosh-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Now-2C9CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:divyatoshupadhyay@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Divy-techie-cmd?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github" alt="Repositories" /></a>
-</p>
+<!-- 1. ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,50:1d4ed8,100:06b6d4&text=DIVYTOSH%20UPADHYAY&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20MACHINE%20LEARNING%20%7C%20DATA%20SCIENCE&descAlignY=58&descSize=16&animation=fadeIn" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,6,2&height=3" alt="divider" />
-</p>
+<!-- 2. ANIMATED TYPING -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=22D3EE&center=true&vCenter=true&width=850&lines=AI+Engineer+%40+Adkrishna;Machine+Learning+Engineer;Generative+AI+Developer;Data+Scientist;Data+Analyst;Python+Developer;Building+Intelligent+AI+Solutions" />
 
-## 👨‍💻 About Me
+<br/>
 
-```python
-class Divytosh:
-    role = "AI Engineer | Data Analyst | Research Analyst"
-    based_in = "Delhi, India"
-    education = "B.Tech in AI & Data Science, GGSIPU (2027)"
-    currently = "Research Analyst at Insights Elite Onsite"
-    focus = ["Machine Learning", "Data Analysis", "Dashboards", "Research"]
-    open_to = "AI / ML engineer and data analyst roles"
-```
+<!-- PROFILE VISITOR COUNTER -->
+<img src="https://komarev.com/ghpvc/?username=Divya-techie-cmd&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 
-- 🔬 **Research Analyst** at Insights Elite Onsite, Delhi (since April 2026)
-- 📊 Previously **Data Analyst** at Adkrishna (Remote, April 2025 to March 2026), after joining as an **AI Engineer (IT)**
-- 🎓 Final-year B.Tech in **Artificial Intelligence & Data Science**, Guru Gobind Singh Indraprastha University (CGPA 8.02/10)
-- 🛠️ I build projects end to end: data, analysis, models and dashboards
+<br/><br/>
+
+<a href="https://github.com/Divya-techie-cmd">
+<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://linkedin.com/in/divytosh-upadhyay-250387290">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:divyatoshupadhyay@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
+</a>
+
+</div>
 
 ---
 
-## 💼 Experience
+<!-- ABOUT ME -->
 
-| Role | Organization | Period |
-|---|---|---|
-| **Research Analyst** | Insights Elite Onsite, Delhi | April 2026 to Present |
-| **Data Analyst** | Adkrishna (Remote) | April 2025 to March 2026 |
-| **AI Engineer (IT)** | Adkrishna (Remote) | Joined August, later moved to Data Analyst |
+<h2 align="center">⚡ ABOUT ME</h2>
 
----
+<div align="center">
 
-## 🧰 Tech Stack
+AI Engineer at **Adkrishna**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
+Passionate about Artificial Intelligence, Machine Learning, Generative AI, Data Science and Automation.
+
+Building intelligent systems and transforming data into practical solutions.
+
+</div>
 
 ---
 
-## 🎯 What I Do
+<!-- 3. ANIMATED TECH STACK -->
 
-| Area | What it covers |
-|---|---|
-| 🤖 **Machine learning** | Classification, clustering and forecasting with scikit-learn |
-| 📊 **Data analysis** | Cleaning, exploring and analyzing data with Python and SQL |
-| 📈 **Dashboards** | Interactive Streamlit apps for exploring results and predicting |
-| 🔬 **Market research** | Survey analysis and research reporting that turns findings into clear insights |
+<h2 align="center">🧠 TECHNICAL SKILLS</h2>
 
----
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧑‍💼 <a href="https://github.com/Divy-techie-cmd/AI-Powered-Portfolio">AI-Powered-Portfolio</a></h3>
-      <p>A portfolio project that showcases my work, projects and skills.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>📡 <a href="https://github.com/Divy-techie-cmd/Production-Grade-MLOps-Monitoring-System">MLOps Monitoring System</a></h3>
-      <p>Predicts model degradation from drift, missing data, latency and model age. Compares four classifiers and includes a Streamlit dashboard.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>📂 More projects</b></summary>
-
-| Project | What it does |
-|---|---|
-| **Customer Segmentation (K-Means)** | Groups customers into segments for targeted marketing |
-| **E-Commerce Customer Behavior Analysis** | Funnel, cohort and RFM analysis |
-| **Employee Attrition Analytics** | HR attrition exploration and prediction model |
-| **Marketing Campaign Performance Analytics** | ROAS, CAC and A/B test analysis |
-| **Retail Sales Analytics Dashboard** | Sales performance dashboard |
-| **Supply Chain & Inventory Analytics** | ABC-XYZ analysis, reorder point and EOQ, supplier scorecards, forecasting |
-| **Banking Transaction Analysis** | SQL query set for analyzing banking transactions |
-
-</details>
-
-👉 See everything on my [repositories page](https://github.com/Divy-techie-cmd?tab=repositories) and my [portfolio](https://divytosh-portfolio.vercel.app).
-
----
-
-## 📊 GitHub Stats
+<h3 align="center">Programming Languages</h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Divy-techie-cmd&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divy-techie-cmd&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,bash,html,css&theme=dark"/>
+</p>
+
+<h3 align="center">AI & Machine Learning</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=dark"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Divy-techie-cmd&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-0F766E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic%20AI-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NLP-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-9333EA?style=for-the-badge"/>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Divy-techie-cmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" />
-</p>
+<h3 align="center">Data Science & Analytics</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Divy-techie-cmd&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+<img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib&theme=dark"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
+
+<h3 align="center">Databases & Cloud</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,aws,gcp,azure&theme=dark"/>
+</p>
+
+<h3 align="center">Development & Deployment</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,flask,fastapi,postman&theme=dark"/>
 </p>
 
 ---
 
-## 🐍 Contribution Snake
+<!-- 4. GITHUB STATISTICS -->
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Divy-techie-cmd/Divy-techie-cmd/output/github-snake-dark.svg" alt="Contribution snake animation" />
-</p>
+<h2 align="center">📊 GITHUB STATISTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Divya-techie-cmd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divya-techie-cmd&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
 
 ---
 
-## 🤝 Let's Connect
+<!-- 5. GITHUB STREAK ANIMATION -->
 
-I am open to **AI / ML engineer and data analyst roles**. If you are hiring, or just want to talk data, I would be glad to hear from you.
+<h2 align="center">🔥 CONTRIBUTION STREAK</h2>
 
-<p align="center">
-  <a href="https://divytosh-portfolio.vercel.app"><img src="https://img.shields.io/badge/View%20Portfolio-2C9CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="View portfolio" /></a>
-  <a href="mailto:divyatoshupadhyay@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=110&section=footer" alt="footer wave" />
-</p>
+<img width="75%" src="https://streak-stats.demolab.com?user=Divya-techie-cmd&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+<!-- 6. CONTRIBUTION ACTIVITY GRAPH -->
+
+<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Divya-techie-cmd&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
+
+---
+
+<!-- 7. GITHUB TROPHIES -->
+
+<h2 align="center">🏆 GITHUB TROPHIES</h2>
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Divya-techie-cmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7"/>
+
+</div>
+
+---
+
+<!-- 8. CONTRIBUTION SNAKE -->
+
+<h2 align="center">🐍 CONTRIBUTION SNAKE ANIMATION</h2>
+
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Divya-techie-cmd/Divya-techie-cmd/output/github-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Divya-techie-cmd/Divya-techie-cmd/output/github-snake.svg">
+<img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Divya-techie-cmd/Divya-techie-cmd/output/github-snake.svg" width="100%">
+</picture>
+
+</div>
+
+---
+
+<!-- 9. ANIMATED CODING SECTION -->
+
+<h2 align="center">💻 CURRENTLY BUILDING</h2>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+AI+Applications;Developing+Machine+Learning+Models;Exploring+Agentic+AI;Working+with+LLMs+and+RAG;Automating+Business+Workflows;Learning+MLOps+and+Cloud+Deployment" />
+
+</div>
+
+---
+
+<!-- 10. ANIMATED FOOTER -->
+
+<div align="center">
+
+<h3>Let's Build Something Intelligent Together!</h3>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:020617&height=150&section=footer&text=KEEP%20LEARNING%20%E2%80%A2%20KEEP%20BUILDING&fontSize=23&fontColor=ffffff&animation=fadeIn&fontAlignY=65"/>
+
+**AI Engineer | Machine Learning | Data Science | Data Analytics**
+
+</div>
+
+<!-- END OF PROFILE -->
