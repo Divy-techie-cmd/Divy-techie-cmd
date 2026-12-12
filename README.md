@@ -74,7 +74,7 @@ I enjoy learning by building, documenting experiments, and improving software th
 <h2 align="center">GITHUB STATISTICS</h2>
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Divy-techie-cmd&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divya-techie-cmd&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divy-techie-cmd&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 </div><!-- 13. MOST-USED LANGUAGES is included in the stats row above --><!-- 14. CONTRIBUTION STREAK -->
 <h2 align="center">CONTRIBUTION STREAK</h2>
 <div align="center">
@@ -91,9 +91,9 @@ I enjoy learning by building, documenting experiments, and improving software th
 <h2 align="center">CONTRIBUTION SNAKE</h2>
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Divya-techie-cmd/Divya-techie-cmd/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Divya-techie-cmd/Divya-techie-cmd/output/github-snake.svg" />
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Divya-techie-cmd/Divya-techie-cmd/output/github-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Divya-techie-cmd/Divy-techie-cmd/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Divya-techie-cmd/Divy-techie-cmd/output/github-snake.svg" />
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Divya-techie-cmd/Divy-techie-cmd/output/github-snake.svg" width="100%" />
   </picture>
 </div><!-- 18. CURRENTLY BUILDING -->
 <h2 align="center">CURRENTLY BUILDING &amp; EXPLORING</h2>
