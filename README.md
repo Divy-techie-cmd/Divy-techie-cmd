@@ -75,21 +75,13 @@ I enjoy learning by building, documenting experiments, and improving software th
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Divy-techie-cmd&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divy-techie-cmd&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-</div><!-- 13. MOST-USED LANGUAGES is included in the stats row above --><!-- 14. CONTRIBUTION STREAK -->
-<h2 align="center">CONTRIBUTION STREAK</h2>
+</div><!-- 13. MOST-USED LANGUAGES is included in the stats row above --><!-- 14. CONTRIBUTION 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Divya-techie-cmd&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak" />
-</div><!-- 15. CONTRIBUTION ACTIVITY GRAPH -->
-<h2 align="center">CONTRIBUTION ACTIVITY</h2>
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Divy-techie-cmd&bg_color=0d1117&color=39ff88&line=06b6d4&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</div><!-- 16. GITHUB TROPHIES -->
-<h2 align="center">GITHUB TROPHIES</h2>
-<div align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Divy-techie-cmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub profile trophies" />
-</div><!-- 17. CONTRIBUTION SNAKE --><h2 align="center">CONTRIBUTION SNAKE</h2>
-<div align="center">
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Divya-techie-cmd/Divy-techie-cmd/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Divya-techie-cmd/Divy-techie-cmd/output/github-snake.svg" />
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Divya-techie-cmd/Divy-techie-cmd/output/github-snake.svg" width="100%" />
+  </picture>
 </div><!-- 18. CURRENTLY BUILDING -->
 <h2 align="center">CURRENTLY BUILDING &amp; EXPLORING</h2>
 <div align="center">
