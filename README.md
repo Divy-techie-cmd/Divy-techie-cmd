@@ -5,11 +5,11 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:020617,48:0f3d2e,100:0891b2&text=DIVYTOSH%20UPADHYAY&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20MACHINE%20LEARNING%20%7C%20DATA%20SCIENCE&descAlignY=59&descSize=15&animation=fadeIn" alt="Divytosh Upadhyay — AI Engineer" /><!-- 2. ANIMATED INTRODUCTION -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39FF88&center=true&vCenter=true&width=900&lines=AI+Engineer+%40+Adkrishna;Machine+Learning+%7C+Generative+AI;LLMs+%7C+RAG+%7C+Agentic+AI;Data+Science+%7C+Data+Analytics;Building+practical+intelligent+systems" alt="Animated introduction" /><!-- 3. PROFILE VISITOR COUNTER -->
 <br />
-<img src="https://komarev.com/ghpvc/?username=Divya-techie-cmd&label=PROFILE%20VIEWS&color=16a34a&style=for-the-badge" alt="Profile visitor counter" /><!-- 4. CONTACT BADGES -->
+<img src="https://komarev.com/ghpvc/?username=Divy-techie-cmd&label=PROFILE%20VIEWS&color=16a34a&style=for-the-badge" alt="Profile visitor counter" /><!-- 4. CONTACT BADGES -->
 
 
 
-<a href="https://github.com/Divya-techie-cmd"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="https://github.com/Divy-techie-cmd"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
 <a href="https://linkedin.com/in/divytosh-upadhyay-250387290"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
 <a href="mailto:divytoshupadhyay@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div><!-- 5. ANIMATED DOT-MATRIX PORTRAIT -->
@@ -73,7 +73,7 @@ I enjoy learning by building, documenting experiments, and improving software th
 </p><p align="center"><sub>These are technologies and areas I use, have worked with, or am actively developing. Familiarity varies by tool; badges are not a claim of expert-level proficiency.</sub></p><!-- 12. GITHUB STATISTICS -->
 <h2 align="center">GITHUB STATISTICS</h2>
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Divya-techie-cmd&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Divy-techie-cmd&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divya-techie-cmd&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 </div><!-- 13. MOST-USED LANGUAGES is included in the stats row above --><!-- 14. CONTRIBUTION STREAK -->
 <h2 align="center">CONTRIBUTION STREAK</h2>
@@ -82,11 +82,11 @@ I enjoy learning by building, documenting experiments, and improving software th
 </div><!-- 15. CONTRIBUTION ACTIVITY GRAPH -->
 <h2 align="center">CONTRIBUTION ACTIVITY</h2>
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Divya-techie-cmd&bg_color=0d1117&color=39ff88&line=06b6d4&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Divy-techie-cmd&bg_color=0d1117&color=39ff88&line=06b6d4&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 </div><!-- 16. GITHUB TROPHIES -->
 <h2 align="center">GITHUB TROPHIES</h2>
 <div align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Divya-techie-cmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub profile trophies" />
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Divy-techie-cmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub profile trophies" />
 </div><!-- 17. CONTRIBUTION SNAKE -->
 <h2 align="center">CONTRIBUTION SNAKE</h2>
 <div align="center">
