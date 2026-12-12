@@ -87,14 +87,9 @@ I enjoy learning by building, documenting experiments, and improving software th
 <h2 align="center">GITHUB TROPHIES</h2>
 <div align="center">
   <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Divy-techie-cmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub profile trophies" />
-</div><!-- 17. CONTRIBUTION SNAKE -->
-<h2 align="center">CONTRIBUTION SNAKE</h2>
+</div><!-- 17. CONTRIBUTION SNAKE --><h2 align="center">CONTRIBUTION SNAKE</h2>
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Divya-techie-cmd/Divy-techie-cmd/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Divya-techie-cmd/Divy-techie-cmd/output/github-snake.svg" />
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Divya-techie-cmd/Divy-techie-cmd/output/github-snake.svg" width="100%" />
-  </picture>
+
 </div><!-- 18. CURRENTLY BUILDING -->
 <h2 align="center">CURRENTLY BUILDING &amp; EXPLORING</h2>
 <div align="center">
